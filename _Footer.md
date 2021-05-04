@@ -1,1 +1,1 @@
-test
+Copyright © 2017 - 2021 Coolapk UWP Project. All Rights Reserved
